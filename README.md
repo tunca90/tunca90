@@ -19,7 +19,7 @@ My work brings together language, data and technology. I'm developing practical 
 | Project | Description | Technologies |
 | --- | --- | --- |
 | [JobScout AI](https://github.com/tunca90/jobscout-ai) | AI-assisted job discovery, screening and automated reporting, with structured validation and evaluation tests. | n8n, Docker, JavaScript, Gemini, APIs |
-| [MarketPulse Analytics](https://github.com/tunca90/marketpulse-analytics) | An ongoing eCommerce analytics project using real-world retail data to explore data quality, international sales and business KPIs. | Python, pandas, NumPy, openpyxl |
+| [MarketPulse Analytics](https://github.com/tunca90/marketpulse-analytics) | An ongoing Python eCommerce analytics project using 541,909 real retail records, with implemented data quality checks and automated CSV reports; cleaning and sales KPIs are next. | Python, pandas, NumPy, openpyxl |
 
 ## Tools and technologies
 
