@@ -8,17 +8,10 @@ I'm currently learning Python for data analysis and using n8n and JavaScript to 
 
 ## Projects
 
-### [JobScout AI](https://github.com/tunca90/jobscout-ai)
-
-A workflow that collects job listings from an API and an RSS feed, extracts details from HTML pages, and uses an LLM to assess language requirements, working hours, location and career fit. The latest version combines two sources, avoids reprocessing saved URLs, and sends an HTML email with a CSV attachment. The public workflow templates passed 17 offline regression checks.
-
-**Tools:** n8n, Docker, JavaScript, Gemini, REST APIs, RSS, HTML parsing.
-
-### [MarketPulse Analytics](https://github.com/tunca90/marketpulse-analytics)
-
-A Python project using 541,909 retail transaction records from the UCI Online Retail dataset. I have implemented exploratory analysis, missing-value checks, duplicate detection, cancellation analysis and aggregate CSV reporting. The next steps are data cleaning, sales KPIs and visualization.
-
-**Tools:** Python, pandas, NumPy, openpyxl.
+| Project | Description | Tools |
+| --- | --- | --- |
+| [JobScout AI](https://github.com/tunca90/jobscout-ai) | Collects job listings from an API and an RSS feed, extracts HTML details, evaluates eligibility and career fit, and sends HTML and CSV reports. The latest version avoids reprocessing saved URLs and passed 17 offline regression checks. | n8n, Docker, JavaScript, Gemini, REST APIs, RSS, HTML parsing |
+| [MarketPulse Analytics](https://github.com/tunca90/marketpulse-analytics) | Python analysis of 541,909 retail transaction records from the UCI Online Retail dataset. Exploratory analysis, data quality checks, cancellation analysis and aggregate CSV reporting are implemented. Cleaning, sales KPIs and visualization are next. | Python, pandas, NumPy, openpyxl |
 
 ## Tools I've used
 
