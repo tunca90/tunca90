@@ -11,7 +11,7 @@ I'm currently learning Python for data analysis and using n8n and JavaScript to 
 | Project | Description | Tools |
 | --- | --- | --- |
 | [JobScout AI](https://github.com/tunca90/jobscout-ai) | Collects job listings from an API and an RSS feed, extracts HTML details, evaluates eligibility and career fit, and sends HTML and CSV reports. The latest version avoids reprocessing saved URLs and passed 17 offline regression checks. | n8n, Docker, JavaScript, Gemini, REST APIs, RSS, HTML parsing |
-| [MarketPulse Analytics](https://github.com/tunca90/marketpulse-analytics) | Python analysis of 541,909 retail transaction records from the UCI Online Retail dataset. Exploratory analysis, data quality checks, cancellation analysis and aggregate CSV reporting are implemented. Cleaning, sales KPIs and visualization are next. | Python, pandas, NumPy, openpyxl |
+| [MarketPulse Analytics](https://github.com/tunca90/marketpulse-analytics) | Python analysis of 541,909 retail transaction records from the UCI Online Retail dataset. Includes exploratory analysis, data quality checks, documented cleaning and harmonization, transaction classification, structural validation and aggregate reports. Sales KPI analysis and visualization are next. | Python, pandas, NumPy, openpyxl |
 
 ## Tools I've used
 
