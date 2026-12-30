@@ -1,35 +1,31 @@
-# Hi, I'm Ahmet Tunca.
+# Ahmet Tunca
 
-**Language Technologies · Data Analytics · Applied AI · Workflow Automation · Computational Research**
+Language Technologies · Data Analytics · Applied AI · Workflow Automation · Computational Research
 
-I'm a master's student in Cognitive, Digital and Empirical English Studies at RWTH Aachen University, Germany, with a background in linguistics, translation and empirical research.
+I'm studying Cognitive, Digital and Empirical English Studies at RWTH Aachen University. My background is in translation, localization, linguistics and empirical research.
 
-My work brings together language, data and technology. I'm developing practical skills through projects that explore AI-assisted workflows, data analysis and reproducible research.
+I'm currently learning Python for data analysis and using n8n and JavaScript to automate tasks. For each project, I document the problem, the methods I used, the results and their limitations. I also include instructions for reproducing the work and tests where applicable.
 
-## What I work on
+## Projects
 
-- **Language technologies:** natural language processing and computational approaches to language
-- **Data analytics:** data cleaning, exploratory analysis, visualization and reporting
-- **Applied AI:** LLM integration, structured outputs and evaluation
-- **Workflow automation:** API integrations, automated reporting and workflow orchestration
-- **Computational research:** empirical methods, statistics and reproducible analysis
+### [JobScout AI](https://github.com/tunca90/jobscout-ai)
 
-## Featured projects
+A workflow that collects job listings from an API and an RSS feed, extracts details from HTML pages, and uses an LLM to assess language requirements, working hours, location and career fit. The latest version combines two sources, avoids reprocessing saved URLs, and sends an HTML email with a CSV attachment. The public workflow templates passed 17 offline regression checks.
 
-| Project | Description | Technologies |
-| --- | --- | --- |
-| [JobScout AI](https://github.com/tunca90/jobscout-ai) | AI-assisted job discovery, screening and automated reporting, with structured validation and evaluation tests. | n8n, Docker, JavaScript, Gemini, APIs |
-| [MarketPulse Analytics](https://github.com/tunca90/marketpulse-analytics) | An ongoing Python eCommerce analytics project using 541,909 real retail records, with implemented data quality checks and automated CSV reports; cleaning and sales KPIs are next. | Python, pandas, NumPy, openpyxl |
+**Tools:** n8n, Docker, JavaScript, Gemini, REST APIs, RSS, HTML parsing.
 
-## Tools and technologies
+### [MarketPulse Analytics](https://github.com/tunca90/marketpulse-analytics)
 
-- **Programming and analysis:** Python, R, JavaScript, pandas, NumPy
-- **AI and automation:** n8n, LLM APIs, REST APIs, JSON
-- **Development tools:** Git, GitHub, Docker
-- **Research and reporting:** statistical analysis, data visualization, Excel
+A Python project using 541,909 retail transaction records from the UCI Online Retail dataset. I have implemented exploratory analysis, missing-value checks, duplicate detection, cancellation analysis and aggregate CSV reporting. The next steps are data cleaning, sales KPIs and visualization.
 
-## Currently learning
+**Tools:** Python, pandas, NumPy, openpyxl.
 
-I'm building on these foundations through hands-on projects in natural language processing, retrieval-augmented generation (RAG), AI agents, LLM evaluation and data visualization.
+## Tools I've used
 
-I use this profile to document what I build, how it works, and what I learn along the way.
+- Data analysis and research: Python, R, pandas, NumPy, Excel, statistics
+- AI and automation: n8n, JavaScript, LLM APIs, REST APIs, JSON
+- Development: Git, GitHub, Docker
+
+## What I'm learning next
+
+Data visualization, natural language processing, retrieval-augmented generation (RAG), AI agents and LLM evaluation.
