@@ -14,7 +14,7 @@ My current work focuses on Python for data analysis and language technologies, a
 | [MarketPulse Analytics](https://github.com/tunca90/marketpulse-analytics) | Python analysis of 541,909 retail transaction records from the UCI Online Retail dataset. Includes exploratory analysis, data quality checks, cleaning and harmonization, transaction classification, structural validation and aggregate reports. KPI analysis and visualization are next. | Python, pandas, NumPy, openpyxl |
 | [ResearchLens AI](https://github.com/tunca90/researchlens-ai) | Extracts page-level text from academic PDFs and exports structured JSON. The initial test processed 32 pages and 162,042 characters; page numbers and character counts were validated. Section detection and LLM-assisted analysis are planned. | Python, PyMuPDF, JSON |
 
-## Tools I've used
+## Tools I have used
 
 - Data analysis and research: Python, R, pandas, NumPy, Excel, statistics
 - AI and automation: n8n, JavaScript, LLM APIs, REST APIs, JSON
